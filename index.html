@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio and resume of an AI and Robotics Trainer with an Electrical and Electronics Engineering background.">
+  <title>Madhan Saran | Portfolio & Resume</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a2e;
+      --panel2: #172238;
+      --text: #edf2ff;
+      --muted: #aab6cf;
+      --accent: #6ee7d2;
+      --accent2: #8da8ff;
+      --line: rgba(255,255,255,.10);
+      --shadow: 0 18px 55px rgba(0,0,0,.24);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at 80% 0%, #1b2b4b 0, transparent 34%), var(--bg);
+      color: var(--text); line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 92%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px);
+      background: rgba(11,16,32,.82); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .3px; }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { padding: 88px 0 68px; display: grid; grid-template-columns: 1.5fr .8fr; gap: 42px; align-items: center; }
+    .eyebrow { color: var(--accent); font-size: .82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height: 1.06; margin: 14px 0 18px; letter-spacing: -2px; }
+    h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); max-width: 650px; font-size: 1.08rem; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 10px; font-weight: 750; border: 1px solid var(--line); }
+    .btn.primary { background: var(--accent); color: #07131a; border-color: var(--accent); }
+    .btn:hover { transform: translateY(-2px); }
+    .profile-card { background: linear-gradient(145deg, #1b2b47, #111a2c); border: 1px solid var(--line); padding: 30px; border-radius: 22px; box-shadow: var(--shadow); }
+    .avatar { width: 112px; height: 112px; border-radius: 28px; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #08111e; font-size: 2.2rem; font-weight: 900; margin-bottom: 20px; }
+    .profile-card h2 { margin: 0 0 4px; font-size: 1.35rem; }
+    .profile-card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .quick { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+    .quick div { background: rgba(255,255,255,.05); border: 1px solid var(--line); padding: 12px; border-radius: 12px; }
+    .quick strong { display: block; color: var(--accent); font-size: 1.1rem; }
+    .quick small { color: var(--muted); }
+    section { padding: 42px 0; }
+    .section-head { margin-bottom: 22px; }
+    .section-head small { color: var(--accent); text-transform: uppercase; letter-spacing: 1.8px; font-weight: 800; }
+    h2.section-title { font-size: 2rem; margin: 5px 0 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 23px; }
+    .card h3 { margin: 0 0 8px; }
+    .card p, .card li { color: var(--muted); }
+    .card ul { padding-left: 20px; margin-bottom: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .tag { background: rgba(110,231,210,.09); border: 1px solid rgba(110,231,210,.22); color: #b8fff1; padding: 6px 10px; border-radius: 999px; font-size: .82rem; }
+    .timeline { border-left: 2px solid rgba(110,231,210,.4); padding-left: 22px; margin-left: 8px; }
+    .timeline .card { position: relative; margin-bottom: 16px; }
+    .timeline .card:before { content: ""; position: absolute; left: -30px; top: 27px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px var(--bg); }
+    .muted { color: var(--muted); }
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .contact-item { background: var(--panel2); padding: 18px; border-radius: 14px; border: 1px solid var(--line); }
+    .contact-item strong { display: block; margin-bottom: 4px; color: var(--accent); }
+    footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 25px 0; color: var(--muted); text-align: center; font-size: .9rem; }
+    .note { font-size: .85rem; color: #8795b2; margin-top: 18px; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 58px; }
+      .grid, .contact-grid { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; font-size: .82rem; }
+      .navlinks a:nth-child(n+5) { display: none; }
+    }
+    @media print {
+      header, .actions, footer { display: none; }
+      body { background: white; color: #111; }
+      .card, .profile-card { background: white; color: #111; border: 1px solid #ddd; box-shadow: none; }
+      .card p, .card li, .profile-card p, .muted { color: #444; }
+      section { padding: 18px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home">Madhan<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container hero" id="home">
+      <div>
+        <div class="eyebrow">Portfolio · Resume</div>
+        <h1>Hello, I'm<br><span>Madhan Saran.</span></h1>
+        <p>
+          AI & Robotics Trainer with an Electrical and Electronics Engineering background.
+          Interested in hands-on learning, embedded systems, IoT projects and computer networking.
+          I enjoy helping students turn ideas into practical technology projects.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar">MS</div>
+        <h2>Madhan Saran</h2>
+        <p>AI & Robotics Trainer | EEE Graduate | Networking Enthusiast</p>
+        <div class="quick">
+          <div><strong>2017</strong><small>Graduation year</small></div>
+          <div><strong>2 Years</strong><small>Experience*</small></div>
+          <div><strong>IoT</strong><small>Project focus</small></div>
+          <div><strong>CCNA</strong><small>Learning path</small></div>
+        </div>
+        <p class="note">*Update the experience duration if your current total is different.</p>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><small>Profile</small><h2 class="section-title">About Me</h2></div>
+        <div class="card">
+          <p>
+            I am an Electrical and Electronics Engineering graduate with practical interests in
+            robotics, Arduino, ESP32, IoT and networking. My work includes supporting student
+            project development, explaining technical concepts in a beginner-friendly way, and
+            preparing hands-on demonstrations for school learning activities.
+          </p>
+          <p>
+            I am continuing to build my networking knowledge, including routing, switching,
+            troubleshooting and network support fundamentals, with the goal of growing into a
+            Network Support Engineer role.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head"><small>What I work with</small><h2 class="section-title">Technical Skills</h2></div>
+        <div class="grid">
+          <div class="card">
+            <h3>Robotics & Embedded Systems</h3>
+            <div class="tags"><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">NodeMCU</span><span class="tag">Sensors</span><span class="tag">Motor Control</span></div>
+          </div>
+          <div class="card">
+            <h3>IoT & Development</h3>
+            <div class="tags"><span class="tag">IoT Prototyping</span><span class="tag">Python Basics</span><span class="tag">C/C++ for Arduino</span><span class="tag">Serial Communication</span></div>
+          </div>
+          <div class="card">
+            <h3>Networking</h3>
+            <div class="tags"><span class="tag">TCP/IP Fundamentals</span><span class="tag">IP Addressing</span><span class="tag">Basic Troubleshooting</span><span class="tag">CCNA Learning</span></div>
+          </div>
+          <div class="card">
+            <h3>Training & Communication</h3>
+            <div class="tags"><span class="tag">Student Training</span><span class="tag">Project Guidance</span><span class="tag">Technical Demonstrations</span><span class="tag">Tamil & English</span></div>
+          </div>
+        </div>
+        <p class="note">Only keep skills you can confidently explain and demonstrate in an interview.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head"><small>Career</small><h2 class="section-title">Work Experience</h2></div>
+        <div class="timeline">
+          <div class="card">
+            <h3>AI & Robotics Trainer</h3>
+            <p class="muted">[Company / Institution Name] · [Location] · [Month Year – Present]</p>
+            <ul>
+              <li>Guide students in building beginner-friendly robotics and IoT projects.</li>
+              <li>Support practical activities using Arduino, ESP32, sensors and electronic components.</li>
+              <li>Explain wiring, code and project operation in a clear, step-by-step manner.</li>
+              <li>Help prepare student demonstrations and project exhibition activities.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Previous Role</h3>
+            <p class="muted">[Company Name] · [Location] · [Dates]</p>
+            <p>Add your previous job responsibilities here, or remove this card if not applicable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head"><small>Hands-on work</small><h2 class="section-title">Selected Projects</h2></div>
+        <div class="grid">
+          <div class="card">
+            <h3>AI Reception Robot</h3>
+            <p>A prototype concept combining ESP32-based movement, voice interaction and AI-assisted responses for a school reception environment.</p>
+            <div class="tags"><span class="tag">ESP32</span><span class="tag">Voice Interface</span><span class="tag">Python</span><span class="tag">Gemini AI</span></div>
+          </div>
+          <div class="card">
+            <h3>Smart Traffic Monitor</h3>
+            <p>An ESP32-based traffic signal demonstration with multiple signal directions and an ambulance-priority control concept.</p>
+            <div class="tags"><span class="tag">ESP32</span><span class="tag">LED Control</span><span class="tag">Automation</span></div>
+          </div>
+          <div class="card">
+            <h3>Smart Plant Monitoring</h3>
+            <p>An IoT learning project using environmental and soil sensing to demonstrate plant-condition monitoring and automated response.</p>
+            <div class="tags"><span class="tag">IoT</span><span class="tag">Sensors</span><span class="tag">ESP32</span></div>
+          </div>
+          <div class="card">
+            <h3>Student Robotics Exhibition Projects</h3>
+            <p>Supported practical student projects such as smart home automation, pedestrian crossing, rain shelter and parking guidance models.</p>
+            <div class="tags"><span class="tag">Robotics Training</span><span class="tag">Prototyping</span><span class="tag">Project Mentoring</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head"><small>Academic background</small><h2 class="section-title">Education</h2></div>
+        <div class="card">
+          <h3>Bachelor of Engineering – Electrical and Electronics Engineering</h3>
+          <p class="muted">[College Name] · [University] · 2017</p>
+          <p>CGPA: 6.1 / 10</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><small>Get in touch</small><h2 class="section-title">Contact</h2></div>
+        <div class="contact-grid">
+          <div class="contact-item"><strong>Email</strong><a href="mailto:your.email@example.com">your.email@example.com</a></div>
+          <div class="contact-item"><strong>Phone</strong><span>[Your phone number]</span></div>
+          <div class="contact-item"><strong>Location</strong><span>Trichy, Tamil Nadu, India</span></div>
+        </div>
+        <p class="note">Replace the sample email, phone number, company and college details before publishing. You can also add your LinkedIn and GitHub profile links here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Madhan Saran · Personal Portfolio</div></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
