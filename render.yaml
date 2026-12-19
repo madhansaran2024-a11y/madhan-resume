@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: madhan-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
